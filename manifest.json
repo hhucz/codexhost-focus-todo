@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "focus-todo",
+  "version": "1.0.0",
+  "name": { "en": "Focus Todo", "zh-CN": "专注待办" },
+  "description": {
+    "en": "A small to-do list with an edge-docking capsule and shared Host storage.",
+    "zh-CN": "带贴边胶囊和独立页面的轻量待办清单，数据保存在共享 Host。"
+  },
+  "author": "hhucz",
+  "repository": "https://github.com/hhucz/codexhost-focus-todo",
+  "screenshots": ["assets/preview-light.png", "assets/preview-dark.png"],
+  "categories": ["workflow", "tools"],
+  "page": {
+    "apiVersion": 1,
+    "entry": "page.mjs",
+    "style": "style.css",
+    "title": { "en": "Focus Todo", "zh-CN": "专注待办" }
+  },
+  "widget": { "apiVersion": 1, "entry": "widget.mjs", "style": "style.css" }
+}
